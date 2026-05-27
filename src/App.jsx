@@ -171,7 +171,7 @@ export default function App() {
   if (screen === "admin") return <AdminScreen users={allUsers} goBack={() => setScreen("home")} />;
 
   return (
-    <div style={{ fontFamily: "'Nunito', sans-serif", background: "#F7F8FA", minHeight: "100vh", maxWidth: 480, margin: "0 auto", position: "relative", overflowX: "hidden" }}>
+    <div style={{ background: "url('/imagen2.jpg') center/cover fixed no-repeat", position: "relative", overflowX: "hidden" }}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -208,7 +208,7 @@ export default function App() {
       )}
 
       {/* Header */}
-      <div style={{ background: "linear-gradient(135deg, #FF4B2B 0%, #FF6B35 100%)", padding: "18px 20px 22px", borderRadius: "0 0 24px 24px", boxShadow: "0 4px 20px rgba(255,75,43,0.3)" }}>
+      <div style={{ background: "url('/imagen1.jpg') center/cover no-repeat", padding: "18px 20px 22px", borderRadius: "0 0 24px 24px", boxShadow: "0 4px 20px rgba(255,75,43,0.3)" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
           <div>
             <div style={{ color: "rgba(255,255,255,0.8)", fontSize: 12, fontWeight: 600 }}>📍 Entregando em</div>
@@ -548,7 +548,7 @@ function ProfileScreen({ user, logout, goBack, redeemPoints, POINTS_TO_REDEEM, M
   return (
     <div style={{ fontFamily: "'Nunito', sans-serif", background: "#F7F8FA", minHeight: "100vh", maxWidth: 480, margin: "0 auto", paddingBottom: 40 }}>
       <style>{`@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap'); * { box-sizing:border-box; margin:0; padding:0; }`}</style>
-      <div style={{ background: "linear-gradient(135deg,#FF4B2B,#FF6B35)", padding: "20px 20px 50px" }}>
+      <div style={{ background: "linear-gradient(135deg, #FF4B2B 0%, #FF6B35 100%)", padding: "20px 20px 50px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <button onClick={goBack} style={{ background: "rgba(255,255,255,0.2)", border: "none", borderRadius: 12, padding: "8px 14px", color: "#fff", fontSize: 14, fontWeight: 700, cursor: "pointer", fontFamily: "inherit" }}>← Cardápio</button>
           <button onClick={logout} style={{ background: "rgba(255,255,255,0.2)", border: "none", borderRadius: 12, padding: "8px 14px", color: "#fff", fontSize: 14, fontWeight: 700, cursor: "pointer", fontFamily: "inherit" }}>Sair</button>
